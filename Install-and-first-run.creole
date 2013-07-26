@@ -4,7 +4,7 @@
 
 3. Click **"..."** near "Panhash",
 
-{{http://2.bp.blogspot.com/--cd43ZY20FQ/UfFfo4qrK1I/AAAAAAAAARs/V2Z1Nh7A2W4/s1600/generate_key.png|Key generation}}
+{{http://4.bp.blogspot.com/-ooU7hXznKt4/UfH_ZckNheI/AAAAAAAAAS8/FA4xE0kRVjo/s1600/generate_key.png|Key generation}}
 
 enter your "First name", "Last name" and "Birth day".
 
