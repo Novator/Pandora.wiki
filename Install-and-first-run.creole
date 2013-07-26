@@ -2,7 +2,7 @@
 
 2. Run Pandora with "Start" menu.
 
-3. Click **"..."** near "Panhash",
+3. Click **"..."** near "Person panhash",
 
 {{http://4.bp.blogspot.com/-ooU7hXznKt4/UfH_ZckNheI/AAAAAAAAAS8/FA4xE0kRVjo/s1600/generate_key.png|Key generation}}
 
