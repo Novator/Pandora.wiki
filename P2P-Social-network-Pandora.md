@@ -382,5 +382,7 @@ Be continued
 
 1/1/2013 heads of "Communication" are added, "Fishing", small typing errors are corrected.
 
-Original from closed SysMagazin:
-http://archive.is/qn9iT
+Original:
+* http://archive.is/qn9iT (archive from closed SysMagazin)
+* http://blog.robux.biz/2012/12/p2p-social-network-pandora.html (on Russian)
+* http://habrahabr.ru/post/164149/ (on Russian)
