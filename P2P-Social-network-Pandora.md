@@ -350,6 +350,8 @@ github.com/Novator/RubyFull/raw/master/rubyfull.exe)
 
 ## Stand!
 
+![](http://3.bp.blogspot.com/-N5znbXB_mNo/UNxACjAmWhI/AAAAAAAAALE/x9_GDkxXUrI/s1600/pandora_final1.jpg)
+
 Described above funktsional yet does not work!
 Some years ago I have sat down to write free accounts department. Repeatedly I changed the name and the system concept. As a result has come to that is described in this article. A code I write by fits, at leisure. Still it is a lot of work, and real life sucks in and constantly distracts from programming … every day more and more. Having been frightened that I and will not have time to realise the project, have decided to publish at least that is. At least to sound idea.
 Probably, I will manage to finish Pandoru to any working state. But it is possible, the fallen banner should be picked up younger.
@@ -357,9 +359,9 @@ Probably, I will manage to finish Pandoru to any working state. But it is possib
 Other similar systems
 Pandora not the first and not a unique social P2P network.
 There are some interesting projects:
-* p2pframework.com/?page_id=9?=en
-* gitorious.org/social-p2p/
-* blogs.cs.st-andrews.ac.uk/peerbook/
+* http://p2pframework.com/?page_id=9?=en
+* http://gitorious.org/social-p2p/
+* http://blogs.cs.st-andrews.ac.uk/peerbook/
 * http://www.st-andrews.ac.uk/news/archive/2010/title,53046,en.php
 
 But all of them are limited by social network function. Pandora it urged to be universal system, for dialogue, business and management of a society.
@@ -373,6 +375,8 @@ I have as though asked a question: «Why we, citizens, run for officials? We loo
 The society should have a tool, using which, citizens can create projects, in common finish them and render them trust.
 Decisions should be accepted by authoritative citizens, experts in the branches to which the society has rendered trust.
 Public services from lazy, insatiable and retaliatory body should turn to mute executors of national will.
+
+![](http://4.bp.blogspot.com/-abhdOtTcxhk/UNxAQ8I54ZI/AAAAAAAAALM/eM-GB8LYfn0/s1600/pandora_final2.jpg)
 
 Be continued
 
