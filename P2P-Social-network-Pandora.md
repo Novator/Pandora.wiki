@@ -59,7 +59,7 @@ Let's consider more close device Pandora.
 
 ## Data of four levels
 
-1. **The world** – the most obvious essence
+=1. **The world** – the most obvious essence
 
 Data, clear to teenagers till 12 years in an every spot on the globe.
 Objects: Human. Community. Country. A city. Street. The address. Language. A word. A thing. Article. A file. Opinion.
@@ -68,14 +68,14 @@ Objects: Human. Community. Country. A city. Street. The address. Language. A wor
 
 ![](http://4.bp.blogspot.com/-bhCuDPPyEvE/UNw89WsvXFI/AAAAAAAAAKI/pxI0FIW9h4E/s1600/pandora_world.png)
 
-2. **Business** – productive and economic activities
+=2. **Business** – productive and economic activities
 
 Data, clear to teenagers of any nationality till 18 years.
 Objects: the Goods. Service. The worker. The client. A warehouse. The order. The transaction. Payment.
 
 ![](http://2.bp.blogspot.com/-xtgIEURgbjk/UNw9Mc-bkpI/AAAAAAAAAKQ/dfZsndx6vio/s1600/pandora_bus_reg.png)
 
-3. **Region** – records of regional value
+=3. **Region** – records of regional value
 
 Data, clear to the socially-adapted citizens of concrete region.
 Objects:
@@ -89,7 +89,7 @@ Infringement — a proven fact of social infringement.
 Punishment — the measures, accepted to communities for infringement indemnification.
 The given cities, area, area or the country can be the regional data.
 
-4. **Node** – the data and the services serving for work of a network of Pandora.
+=4. **Node** – the data and the services serving for work of a network of Pandora.
 
 Objects: Parameter. A key. The signature. The site. A patch. Event. Storehouse.
 
@@ -318,33 +318,33 @@ Here the current list: ruby, gtk, sqlite, openssl, gstreamer.
 
 1. Establish git in Ubuntu:
 
-sudo apt-get install git
+`sudo apt-get install git`
 
 (In Windows establish «Git-x.x.x... exe» from here:
 code.google.com/p/msysgit/downloads/list)
 
 2. Create the empty catalogue «Pandora», remaining in it download Pandora using git:
 
-mkdir /home/user/Pandora
-cd /home/user/Pandora
-git clone https://github.com/Novator/Pandora.git
+`mkdir /home/user/Pandora`
+`cd /home/user/Pandora`
+`git clone --depth=1 https://github.com/Novator/Pandora.git`
 
 3. Make script Pandora.sh zapuskamym (only for Ubuntu):
 
-chmod +x ./pandora.sh
+`chmod +x ./pandora.sh`
 
 4. Establish additional packages for Ubuntu:
 
-sudo ./pandora.sh --init
+`sudo ./pandora.sh --init`
 
 (In Windows you can unpack archive from here:
 github.com/Novator/RubyFull/raw/master/rubyfull.exe)
 
 5. Start Pandora in Ubuntu:
 
-./pandora.sh
+`./pandora.sh`
 
-(In Windows start a bat-file pandora.bat)
+(In Windows start a bat-file _pandora.bat_)
 
 ## Stand!
 
@@ -355,10 +355,10 @@ Probably, I will manage to finish Pandoru to any working state. But it is possib
 Other similar systems
 Pandora not the first and not a unique social P2P network.
 There are some interesting projects:
-p2pframework.com/?page_id=9?=en
-gitorious.org/social-p2p/
-blogs.cs.st-andrews.ac.uk/peerbook/
-http://www.st-andrews.ac.uk/news/archive/2010/title,53046,en.php
+* p2pframework.com/?page_id=9?=en
+* gitorious.org/social-p2p/
+* blogs.cs.st-andrews.ac.uk/peerbook/
+* http://www.st-andrews.ac.uk/news/archive/2010/title,53046,en.php
 
 But all of them are limited by social network function. Pandora it urged to be universal system, for dialogue, business and management of a society.
 
