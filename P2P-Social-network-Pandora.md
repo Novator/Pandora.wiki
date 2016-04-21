@@ -316,31 +316,33 @@ Here the current list: ruby, gtk, sqlite, openssl, gstreamer.
 
 ## The installation
 
-1. Establish git in Ubuntu:
+(See [Install and first run](https://github.com/Novator/Pandora/wiki/Install-and-first-run) manual)
+
+=1. Establish git in Ubuntu:
 
 `sudo apt-get install git`
 
 (In Windows establish «Git-x.x.x... exe» from here:
 code.google.com/p/msysgit/downloads/list)
 
-2. Create the empty catalogue «Pandora», remaining in it download Pandora using git:
+=2. Create the empty catalogue «Pandora», remaining in it download Pandora using git:
 
 `mkdir /home/user/Pandora`
 `cd /home/user/Pandora`
 `git clone --depth=1 https://github.com/Novator/Pandora.git`
 
-3. Make script Pandora.sh zapuskamym (only for Ubuntu):
+=3. Make script Pandora.sh zapuskamym (only for Ubuntu):
 
 `chmod +x ./pandora.sh`
 
-4. Establish additional packages for Ubuntu:
+=4. Establish additional packages for Ubuntu:
 
 `sudo ./pandora.sh --init`
 
 (In Windows you can unpack archive from here:
 github.com/Novator/RubyFull/raw/master/rubyfull.exe)
 
-5. Start Pandora in Ubuntu:
+=5. Start Pandora in Ubuntu:
 
 `./pandora.sh`
 
