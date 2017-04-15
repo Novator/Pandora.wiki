@@ -21,7 +21,7 @@ Key will be generated and listener will run automatically.
 
 {{http://2.bp.blogspot.com/-BHqEzV5TPEA/UfFhln6qAEI/AAAAAAAAASU/ZRWGoz33wPw/s1600/auth_and_listen.png|Authorized and listen}}
 
-4. Open **"Pandora - Nodes"**, press **"Insert"** key, fill node fields:
+4. Open **"Node - Nodes"**, press **"Insert"** key, fill node fields:
 
 "Address" - **127.0.0.1**
 
@@ -29,7 +29,7 @@ Key will be generated and listener will run automatically.
 
 {{http://1.bp.blogspot.com/-RJWEBXkFAvw/UfFg3yY8_pI/AAAAAAAAASE/4bVsIU8NvrU/s1600/node_new.png|New Node}}
 
-5. Start hunt via **"Pandora - Hunt"**, after it you must see **"1/1/0"** right bottom corner.
+5. Start hunt via **"Node - Hunt"**, after it you must see **"1/1/0"** right bottom corner.
 
 {{http://4.bp.blogspot.com/-wKycJLIC3wQ/UfFhOSUphwI/AAAAAAAAASM/3eh6q2GguEM/s1600/hunt_and_captcha.png|Hunt and captcha}}
 
@@ -45,7 +45,7 @@ you will see "Dialog" with yourself.
 
 8. Try to type and send message. It must work.
 
-9. Open **"Pandora - Keys"**, press "Enter" on key with **"81"** kind, click **"Vouch"** on bottom, then "OK".
+9. Open **"Node - Keys"**, press "Enter" on key with **"81"** kind, click **"Vouch"** on bottom, then "OK".
 
 {{http://4.bp.blogspot.com/-pepwdZAeFaU/UfFi1upB5RI/AAAAAAAAASs/ZfvZnk7TF8I/s1600/key_vouch.png|Vouch a key}}
 
