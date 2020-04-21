@@ -1,4 +1,4 @@
-1. Download [[deb|https://github.com/Novator/Pandora/releases/download/0.6-alpha/pandora-net_0.6-1ubuntu_all.deb]]-packet or [[exe|https://github.com/Novator/Pandora/releases/download/0.6-alpha/pandora_setup.exe]]-installer of Pandora, install it.
+1. Download [[deb|https://github.com/Novator/Pandora/releases/download/0.7-alpha/pandora-net_0.7-ubuntu.deb]]-packet or [[exe|https://github.com/Novator/Pandora/releases/download/0.7-alpha/pandora_setup.exe]]-installer of Pandora, install it.
 
 Or you can execute in Ubuntu:
 {{{
